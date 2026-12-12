@@ -41,7 +41,8 @@ Repositorio dedicado a compilar mis certificados de aprendizaje continuo.
 
 ## Desarrollo Backend
 
-* **Fundamentos de Python** — [Ver PDF](https://github.com/avdeloya13/Certificaciones/blob/main/8.%20Fundamentos%20de%20Python.pdf)
+* **DataCamp: Introducción a FastAPI** — [Ver PDF]() — [Ver Curso](https://www.datacamp.com/completed/statement-of-accomplishment/course/e57e15a8e56a04bdca4a84f8554d5882d814bd96?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa)
+* **OpenAcademy: Fundamentos de Python** — [Ver PDF](https://github.com/avdeloya13/Certificaciones/blob/main/8.%20Fundamentos%20de%20Python.pdf)
 
 ## Ciberseguridad
 
